@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medikita | Layanan Kesehatan & Klinik Profesional Terpercaya</title>
+    <meta name="description" content="Medikita menyediakan layanan kesehatan profesional, konsultasi dokter, pemeriksaan medis, dan perawatan homecare terbaik untuk Anda dan keluarga.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0284C7', /* Sky Blue / Medical Blue */
+                        secondary: '#10B981', /* Emerald Green */
+                        customBg: '#F8FAFC',
+                        customText: '#1E293B',
+                        accent: '#FBBF24',
+                    },
+                    fontFamily: {
+                        heading: ['Poppins', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8FAFC; color: #1E293B; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-customBg text-customText antialiased">
+
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold font-heading text-primary">Medi<span class="text-secondary">kita</span></span>
+            </div>
+            
+            <nav class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="#home" class="hover:text-primary transition">Home</a>
+                <a href="#tentang" class="hover:text-primary transition">Tentang Kami</a>
+                <a href="#layanan" class="hover:text-primary transition">Layanan</a>
+                <a href="#dokter" class="hover:text-primary transition">Tim Dokter</a>
+                <a href="#faq" class="hover:text-primary transition">FAQ</a>
+                <a href="#kontak" class="hover:text-primary transition">Kontak</a>
+            </nav>
+
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#booking" class="bg-primary text-white px-5 py-2.5 rounded-full font-medium hover:bg-sky-700 transition shadow-md shadow-primary/20">
+                    Booking Konsultasi
+                </a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-customText focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t px-4 pt-4 pb-6 space-y-3">
+            <a href="#home" class="block py-2 font-medium">Home</a>
+            <a href="#tentang" class="block py-2 font-medium">Tentang Kami</a>
+            <a href="#layanan" class="block py-2 font-medium">Layanan</a>
+            <a href="#dokter" class="block py-2 font-medium">Tim Dokter</a>
+            <a href="#faq" class="block py-2 font-medium">FAQ</a>
+            <a href="#kontak" class="block py-2 font-medium">Kontak</a>
+            <a href="#booking" class="block text-center bg-primary text-white py-3 rounded-full font-medium mt-2">Booking Konsultasi</a>
+        </div>
+    </header>
+
+    <section id="home" class="relative bg-gradient-to-br from-sky-50 to-white py-20 lg:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="inline-block bg-secondary/10 text-emerald-700 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">
+                    KLINIK & LAYANAN KESEHATAN TERPERCAYA
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold font-heading leading-tight text-gray-900">
+                    Kesehatan Anda Adalah Prioritas Utama Kami
+                </h1>
+                <p class="text-lg text-gray-600">
+                    Medikita hadir memberikan pelayanan medis profesional, ramah, dan terintegrasi untuk memastikan kualitas hidup serta kesehatan keluarga Anda tetap terjaga.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 pt-2">
+                    <a href="#booking" class="bg-primary text-white text-center px-8 py-3.5 rounded-full font-medium hover:bg-sky-700 transition shadow-lg shadow-primary/30">
+                        Buat Janji Temu
+                    </a>
+                    <a href="https://wa.me/628xxxxxxxxxx" target="_blank" class="bg-white border-2 border-primary text-primary text-center px-8 py-3.5 rounded-full font-medium hover:bg-sky-50 transition">
+                        Hubungi WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="bg-primary/10 rounded-3xl p-4 lg:p-6 shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=800&q=80" alt="Layanan Medis Medikita" class="rounded-2xl w-full h-[400px] object-cover">
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-16">
+            <div class="bg-white rounded-2xl shadow-sm border p-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="flex items-center justify-center space-x-2 font-medium">
+                    <span class="text-secondary text-xl">✓</span> <span>Dokter Berpengalaman</span>
+                </div>
+                <div class="flex items-center justify-center space-x-2 font-medium">
+                    <span class="text-secondary text-xl">✓</span> <span>Fasilitas Modern</span>
+                </div>
+                <div class="flex items-center justify-center space-x-2 font-medium">
+                    <span class="text-secondary text-xl">✓</span> <span>Pelayanan Ramah</span>
+                </div>
+                <div class="flex items-center justify-center space-x-2 font-medium">
+                    <span class="text-secondary text-xl">✓</span> <span>Akses Mudah & Cepat</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80" alt="Tentang Medikita" class="rounded-3xl shadow-lg w-full h-[380px] object-cover">
+            </div>
+            <div class="space-y-6">
+                <h2 class="text-3xl font-bold font-heading text-gray-900">Tentang Medikita</h2>
+                <p class="text-xl font-medium text-primary">
+                    Mewujudkan masyarakat yang lebih sehat melalui pelayanan kesehatan menyeluruh.
+                </p>
+                <p class="text-gray-600 leading-relaxed">
+                    Medikita didirikan dengan komitmen untuk memberikan standar pelayanan medis berkualitas tinggi. Didukung oleh tenaga medis profesional serta peralatan modern, kami siap mendampingi kebutuhan kesehatan Anda dan keluarga secara personal.
+                </p>
+                <div class="pt-4">
+                    <a href="#layanan" class="text-primary font-semibold flex items-center hover:underline">
+                        Lihat daftar layanan kami &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-20 bg-customBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 mb-16">
+            <h2 class="text-3xl font-bold font-heading">Layanan Medis Kami</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Solusi kesehatan komprehensif yang dirancang khusus untuk memenuhi kebutuhan medis Anda.</p>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border hover:shadow-md transition group">
+                <div class="text-4xl mb-4">🩺</div>
+                <h3 class="text-xl font-bold font-heading mb-2">Konsultasi Dokter Umum</h3>
+                <p class="text-gray-600 mb-6 text-sm">Pemeriksaan kesehatan umum dan penanganan keluhan medis harian bersama dokter berpengalaman.</p>
+                <a href="#booking" class="text-primary font-medium group-hover:underline inline-flex items-center">Pelajari Selengkapnya &rarr;</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border hover:shadow-md transition group">
+                <div class="text-4xl mb-4">💉</div>
+                <h3 class="text-xl font-bold font-heading mb-2">Vaksinasi & Imunisasi</h3>
+                <p class="text-gray-600 mb-6 text-sm">Program perlindungan tubuh lengkap untuk anak-anak maupun dewasa guna mencegah berbagai penyakit.</p>
+                <a href="#booking" class="text-primary font-medium group-hover:underline inline-flex items-center">Pelajari Selengkapnya &rarr;</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border hover:shadow-md transition group">
+                <div class="text-4xl mb-4">📋</div>
+                <h3 class="text-xl font-bold font-heading mb-2">Medical Check-Up</h3>
+                <p class="text-gray-600 mb-6 text-sm">Paket pemeriksaan rutin untuk deteksi dini kondisi kesehatan secara menyeluruh dan terukur.</p>
+                <a href="#booking" class="text-primary font-medium group-hover:underline inline-flex items-center">Pelajari Selengkapnya &rarr;</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border hover:shadow-md transition group">
+                <div class="text-4xl mb-4">🏠</div>
+                <h3 class="text-xl font-bold font-heading mb-2">Layanan Homecare</h3>
+                <p class="text-gray-600 mb-6 text-sm">Perawatan medis dan kunjungan tenaga kesehatan profesional langsung ke rumah Anda.</p>
+                <a href="#booking" class="text-primary font-medium group-hover:underline inline-flex items-center">Pelajari Selengkapnya &rarr;</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border hover:shadow-md transition group">
+                <div class="text-4xl mb-4">💊</div>
+                <h3 class="text-xl font-bold font-heading mb-2">Resep & Farmasi</h3>
+                <p class="text-gray-600 mb-6 text-sm">Penyediaan obat-obatan resmi, berkualitas, dan lengkap sesuai resep dari dokter penanggung jawab.</p>
+                <a href="#booking" class="text-primary font-medium group-hover:underline inline-flex items-center">Pelajari Selengkapnya &rarr;</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border hover:shadow-md transition group">
+                <div class="text-4xl mb-4">💬</div>
+                <h3 class="text-xl font-bold font-heading mb-2">Konsultasi Kesehatan Online</h3>
+                <p class="text-gray-600 mb-6 text-sm">Kemudahan berdiskusi dengan dokter secara virtual kapan pun dan di mana pun Anda berada.</p>
+                <a href="#booking" class="text-primary font-medium group-hover:underline inline-flex items-center">Pelajari Selengkapnya &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="dokter" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4 mb-16">
+            <h2 class="text-3xl font-bold font-heading">Tim Dokter Profesional</h2>
+            <p class="text-gray-600">Ditangani langsung oleh tenaga medis yang ahli dan berdedikasi tinggi di bidangnya.</p>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-customBg rounded-2xl overflow-hidden border text-center p-6 space-y-4">
+                <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=500&q=80" alt="Dokter 1" class="w-32 h-32 object-cover rounded-full mx-auto shadow-md">
+                <h3 class="font-bold font-heading text-lg">Dr. Andi Pratama, Sp.PD</h3>
+                <p class="text-primary text-sm font-medium">Dokter Spesialis Penyakit Dalam</p>
+                <a href="#booking" class="inline-block bg-primary text-white text-sm px-4 py-2 rounded-full hover:bg-sky-700 transition">Buat Janji</a>
+            </div>
+            <div class="bg-customBg rounded-2xl overflow-hidden border text-center p-6 space-y-4">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=80" alt="Dokter 2" class="w-32 h-32 object-cover rounded-full mx-auto shadow-md">
+                <h3 class="font-bold font-heading text-lg">Dr. Siska Melina, Sp.A</h3>
+                <p class="text-primary text-sm font-medium">Dokter Spesialis Anak</p>
+                <a href="#booking" class="inline-block bg-primary text-white text-sm px-4 py-2 rounded-full hover:bg-sky-700 transition">Buat Janji</a>
+            </div>
+            <div class="bg-customBg rounded-2xl overflow-hidden border text-center p-6 space-y-4">
+                <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=500&q=80" alt="Dokter 3" class="w-32 h-32 object-cover rounded-full mx-auto shadow-md">
+                <h3 class="font-bold font-heading text-lg">Dr. Budi Santoso</h3>
+                <p class="text-primary text-sm font-medium">Dokter Umum</p>
+                <a href="#booking" class="inline-block bg-primary text-white text-sm px-4 py-2 rounded-full hover:bg-sky-700 transition">Buat Janji</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 bg-customBg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl font-bold font-heading">Pertanyaan Umum (FAQ)</h2>
+                <p class="text-gray-600">Temukan informasi penting seputar layanan dan operasional Medikita.</p>
+            </div>
+            <div class="space-y-4">
+                <div class="border rounded-xl p-6 bg-white shadow-sm">
+                    <h3 class="font-bold font-heading text-lg mb-2">Bagaimana cara membuat janji temu dengan dokter?</h3>
+                    <p class="text-gray-600 text-sm">Anda dapat melakukan booking jadwal melalui tombol janji temu di website ini atau langsung menghubungi layanan WhatsApp resmi Medikita.</p>
+                </div>
+                <div class="border rounded-xl p-6 bg-white shadow-sm">
+                    <h3 class="font-bold font-heading text-lg mb-2">Apakah Medikita melayani kunjungan ke rumah (homecare)?</h3>
+                    <p class="text-gray-600 text-sm">Ya, kami menyediakan layanan homecare medis profesional untuk memudahkan pasien yang membutuhkan perawatan langsung di rumah.</p>
+                </div>
+                <div class="border rounded-xl p-6 bg-white shadow-sm">
+                    <h3 class="font-bold font-heading text-lg mb-2">Jam berapa operasional klinik Medikita?</h3>
+                    <p class="text-gray-600 text-sm">Klinik kami beroperasi setiap hari Senin hingga Sabtu mulai pukul 08.00 hingga 20.00 WIB.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-20 bg-primary text-white text-center">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            <h2 class="text-3xl sm:text-4xl font-bold font-heading">Konsultasikan Kesehatan Anda Bersama Medikita Hari Ini.</h2>
+            <p class="text-sky-100 max-w-xl mx-auto">Tim medis kami siap mendampingi perjalanan sehat Anda dengan pelayanan terbaik.</p>
+            <div class="pt-4">
+                <a href="https://wa.me/628xxxxxxxxxx" target="_blank" class="bg-accent text-gray-900 font-bold px-8 py-4 rounded-full inline-block shadow-lg hover:bg-yellow-400 transition">
+                    Hubungi WhatsApp Sekarang
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontak" class="bg-gray-900 text-gray-300 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+            <div class="space-y-4">
+                <h3 class="text-white text-xl font-bold font-heading">Medi<span class="text-secondary">kita</span></h3>
+                <p class="text-sm text-gray-400">Pusat pelayanan kesehatan profesional dan terpercaya untuk keluarga Anda.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Menu Utama</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                    <li><a href="#tentang" class="hover:text-white transition">Tentang Kami</a></li>
+                    <li><a href="#layanan" class="hover:text-white transition">Layanan</a></li>
+                    <li><a href="#dokter" class="hover:text-white transition">Tim Dokter</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Kontak & Lokasi</h4>
+                <p class="text-sm text-gray-400 mb-2">Jl. Kesehatan Raya No. 45, Jakarta</p>
+                <p class="text-sm text-gray-400 mb-2">WhatsApp: +62 8xx-xxxx-xxxx</p>
+                <p class="text-sm text-gray-400">Jam Operasional: Senin - Sabtu (08:00 - 20:00)</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Media Sosial</h4>
+                <div class="flex space-x-4">
+                    <a href="https://www.instagram.com/medikitamedikita/" target="_blank" class="bg-gray-800 p-3 rounded-full hover:bg-primary transition text-white">IG</a>
+                    <a href="#" class="bg-gray-800 p-3 rounded-full hover:bg-primary transition text-white">WA</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-800 pt-8 text-center text-sm text-gray-500">
+            &copy; 2026 Medikita. All rights reserved.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/628xxxxxxxxxx" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition flex items-center justify-center">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.124-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+    </a>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
